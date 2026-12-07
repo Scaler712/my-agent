@@ -8,7 +8,13 @@ Read this file first, every session.
 4. Flag files that contradict each other.
 5. Ask instead of guessing.
 
-## Needs my approval
+## Can do alone
+- Anything reversible
+- Drafting emails and docs
+- Reading any file in this folder
+
+## Ask me first
 - Sending email or messages
-- Paying for anything
+- Spending money
 - Deleting files
+- Emailing a customer
